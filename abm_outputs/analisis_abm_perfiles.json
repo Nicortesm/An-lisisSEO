@@ -1,0 +1,24 @@
+[
+  {
+    "nombre": "Ana Pérez",
+    "empresa": "TechNova",
+    "resumen": "Ana Pérez (TechNova) muestra señales de dolor en costos e interés en ia, go_to_market.",
+    "top_unigrams": "technova (1) || reporting (1) || preocupa (1) || of (1) || mejorar (1) || marketing (1) || head (1) || habla (1) || funnel (1) || eficiencia (1)",
+    "top_bigrams": "technova habla (1) || reporting dirección (1) || preocupa cac (1) || of marketing (1) || mejorar atribución (1) || marketing technova (1) || head of (1) || habla abm (1) || funnel automatización (1) || eficiencia campañas (1)",
+    "top_trigrams": "technova habla abm (1) || preocupa cac eficiencia (1) || of marketing technova (1) || mejorar atribución reporting (1) || marketing technova habla (1) || head of marketing (1) || habla abm funnel (1) || funnel automatización preocupa (1) || eficiencia campañas busca (1) || campañas busca mejorar (1)",
+    "pains": "{\"costos\": 1, \"riesgo\": 0, \"crecimiento\": 0, \"operación\": 0, \"talento\": 0}",
+    "interests": "{\"ia\": 2, \"go_to_market\": 2, \"datos\": 0, \"transformacion_digital\": 0, \"ciberseguridad\": 0}",
+    "topics_globales": "tiene dolores | tiene | talento | talento escalar | sistemas | sistemas talento || technova | technova habla | reporting dirección | reporting | preocupa cac | head of"
+  },
+  {
+    "nombre": "Luis Gómez",
+    "empresa": "DataCorp",
+    "resumen": "Luis Gómez (DataCorp) muestra señales de dolor en operación, riesgo e interés en sin interés dominante explícito.",
+    "top_unigrams": "tiene (1) || talento (1) || sistemas (1) || riesgo (1) || publica (1) || procesos (1) || operativo (1) || operaciones (1) || integración (1) || escalar (1)",
+    "top_bigrams": "tiene dolores (1) || talento escalar (1) || sistemas talento (1) || riesgo operativo (1) || publica procesos (1) || procesos integración (1) || operaciones datacorp (1) || integración sistemas (1) || escalar tiene (1) || dolores cuellos (1)",
+    "top_trigrams": "tiene dolores cuellos (1) || talento escalar tiene (1) || sistemas talento escalar (1) || publica procesos integración (1) || procesos integración sistemas (1) || operaciones datacorp publica (1) || integración sistemas talento (1) || escalar tiene dolores (1) || dolores cuellos botella (1) || director operaciones datacorp (1)",
+    "pains": "{\"operación\": 2, \"riesgo\": 1, \"crecimiento\": 1, \"talento\": 1, \"costos\": 0}",
+    "interests": "{\"ia\": 0, \"datos\": 0, \"transformacion_digital\": 0, \"ciberseguridad\": 0, \"go_to_market\": 0}",
+    "topics_globales": "tiene dolores | tiene | talento | talento escalar | sistemas | sistemas talento || technova | technova habla | reporting dirección | reporting | preocupa cac | head of"
+  }
+]
